@@ -4,15 +4,6 @@
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![Go](https://img.shields.io/badge/Go-1.26+-00ADD8.svg)](go.mod)
 
-> **⚠️ EXPERIMENTAL — USE AT YOUR OWN RISK**
->
-> This project is experimental and provided "as-is" without any warranty or
-> guarantee of any kind. It has not been audited for security and is not
-> intended for production use. The authors and contributors accept no
-> responsibility or liability for any damages, data loss, security incidents,
-> or other consequences arising from the use of this software. **You use this
-> software entirely at your own risk.**
-
 > This is an **unofficial** community plugin and is not affiliated with or
 > endorsed by SPIFFE, SPIRE, the CNCF, or any hardware vendor.
 

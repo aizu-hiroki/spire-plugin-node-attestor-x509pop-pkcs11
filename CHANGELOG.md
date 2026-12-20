@@ -1,5 +1,19 @@
 # Changelog
 
+## [v1.0.0] - 2026-12-21
+
+### Changed
+
+- First stable release. Removed the experimental notice from the README.
+
+### Dependencies
+
+- Bumped `actions/checkout` and `actions/setup-go` to v7
+- Bumped `goreleaser/goreleaser-action` to v7
+- Bumped go module dependencies (`grpc`, etc.)
+
+---
+
 ## [v0.2.0] - 2026-04-26
 
 ### Added
