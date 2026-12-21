@@ -49,8 +49,8 @@ github.com/oklog/run v1.0.0/go.mod h1:dlhp/R75TPv97u0XWUtDeV/lRKWPKSdTuV0TZvrmrQ
 github.com/pmezard/go-difflib v1.0.0 h1:4DBwDE0NGyQoBHbLQYPwSUPoCMWR5BEzIk/f1lZbAQM=
 github.com/pmezard/go-difflib v1.0.0/go.mod h1:iKH77koFhYxTK1pcRnkKkqfTogsbg7gZNVY4sRDYZ/4=
 github.com/prometheus/client_model v0.0.0-20190812154241-14fe0d1b01d4/go.mod h1:xMI15A0UPsDsEKsMN9yxemIoYk6Tm2C1GtYGdfGttqA=
-github.com/spiffe/spire-plugin-sdk v1.16.0 h1:yvqQdwZRf0H3HEnaUBFqtAOqZg9XzTPWZ7UTUdj5Jg0=
-github.com/spiffe/spire-plugin-sdk v1.16.0/go.mod h1:t0XDS0NyQG1OBkW1qsFzX93mqCHhxt4FRgy22gjO40Q=
+github.com/spiffe/spire-plugin-sdk v1.16.1 h1:uQmo3poZIo8XIBgCcU4YTsouKBchv0RnbGSGKnSEWG4=
+github.com/spiffe/spire-plugin-sdk v1.16.1/go.mod h1:jB+UTsjo26uxHOtRpxNLm1LAXoP7PMsssMqrb+mxKDU=
 github.com/stretchr/objx v0.1.0/go.mod h1:HFkY916IF+rwdDfMAkV7OtwuqBVzrE8GR6GFx+wExME=
 github.com/stretchr/testify v1.2.2/go.mod h1:a8OnRcib4nhh0OaRAV+Yts87kKdq0PP7pXfy6kDkUVs=
 github.com/stretchr/testify v1.3.0/go.mod h1:M5WIy9Dh21IEIfnGCwXGc5bZfKNJtfHm1UVUgZn+9EI=

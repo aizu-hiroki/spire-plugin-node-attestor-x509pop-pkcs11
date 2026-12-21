@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/ebitengine/purego v0.11.3
 	github.com/hashicorp/hcl v1.0.0
-	github.com/spiffe/spire-plugin-sdk v1.16.0
+	github.com/spiffe/spire-plugin-sdk v1.16.1
 	google.golang.org/grpc v1.86.0
 )
 
